@@ -366,26 +366,26 @@
       "rows": [
         {
           "name": {
-            "zh": "短期寄存(1–15天)",
-            "en": "Short-term storage (1–15 days)",
-            "kr": "단기 보관(1~15일)"
+            "zh": "短期寄存(1–20天)",
+            "en": "Short-term storage (1–20 days)",
+            "kr": "단기 보관(1~20일)"
           },
           "price": {
-            "zh": "¥30/天 起",
-            "en": "Starting from ¥30/day",
-            "kr": "1일 30엔부터"
+            "zh": "₩5000/箱/天",
+            "en": "₩5000/box/day",
+            "kr": "₩5000/박스/일"
           }
         },
         {
           "name": {
-            "zh": "长期寄存(15天以上)",
-            "en": "Long-term storage (over 15 days)",
-            "kr": "장기 보관(15일 이상)"
+            "zh": "长期寄存(30天以上)",
+            "en": "Long-term storage (more than 30 days)",
+            "kr": "장기보관(30일 이상)"
           },
           "price": {
-            "zh": "¥17/天 起",
-            "en": "From ¥17/day",
-            "kr": "¥17/일 부터"
+            "zh": "₩70000/3箱/月",
+            "en": "₩70000/3 boxes/month",
+            "kr": "₩70000/3박스/월"
           }
         },
         {
@@ -395,9 +395,9 @@
             "kr": "짐 한국으로 배송(한 번에 5개 이하)"
           },
           "price": {
-            "zh": "¥42/kg 起（包国内运费）",
-            "en": "From ¥42/kg (including domestic shipping)",
-            "kr": "42위안/kg부터(국내 배송비 포함)"
+            "zh": "₩9000/kg（包国内运费）",
+            "en": "₩9000/kg (domestic shipping included)",
+            "kr": "₩9000/kg (국내배송비 포함)"
           }
         },
         {

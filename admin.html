@@ -70,6 +70,10 @@
   .key{font-size:.7rem; color:var(--umber); font-family:ui-monospace,Menlo,monospace;}
   details{margin-bottom:.8rem;}
   summary{cursor:pointer; font-weight:700; padding:.3rem 0;}
+  details details{margin:.5rem 0 .5rem .1rem; padding-left:.7rem; border-left:2px solid var(--line);}
+  .secname{margin:1.5rem 0 .5rem; padding-top:.5rem; border-top:2px solid var(--ink); font-size:.78rem; font-weight:700; letter-spacing:.08em; color:var(--umber);}
+  .secname:first-child{margin-top:0;}
+  .secname .key{font-weight:400; letter-spacing:0; margin-top:.15rem;}
   .check{display:flex; align-items:center; gap:.35rem; font-size:.88rem;}
   .trb{border:0; background:none; padding:0 .2rem; color:var(--rust); font-size:.72rem; font-weight:600;}
   .lab{display:flex; justify-content:space-between; align-items:center;}
@@ -85,7 +89,7 @@
 </head>
 <body>
 <div class="top">
-  <h1>能能贸易 · 后台 <small style="font-weight:400;font-size:.65rem;color:var(--umber)">v11-19d</small></h1>
+  <h1>能能贸易 · 后台 <small style="font-weight:400;font-size:.65rem;color:var(--umber)">v12-15a</small></h1>
   <span class="msg" id="msg">载入中…</span>
   <span class="spacer"></span>
   <label class="check" title="在中文框打字后，自动翻译成英文和韩文"><input type="checkbox" id="autoTr"> 自动翻译</label>
@@ -492,8 +496,8 @@
     var pane = document.getElementById('pane-data'); pane.innerHTML = '';
 
     // 限时活动
-    var promo = h('details', {open:true}, [h('summary', {text:'限时活动'}),
-      h('p', {class:'key', text:'填了中文就会在首页右侧显示，清空就隐藏。'})]);
+    var promo = h('details', {}, [h('summary', {text:'限时活动'}),
+      h('p', {class:'key', text:'填了中文，首页大图里就会显示「限时活动」小框，清空就隐藏。'})]);
     var promoEls = {}, promoLabels = {};
     LANGS.forEach(function(l){
       var ta = h('textarea', {rows:2, oninput:function(){ content.promo[l] = ta.value; changed(); }});
@@ -502,8 +506,6 @@
       promo.appendChild(h('div', {class:'field'}, [promoLabels[l], ta]));
     });
     promoLabels.zh.appendChild(trButton(wireTr(promoEls, function(l, v){ content.promo[l] = v; })));
-    pane.appendChild(promo);
-
     // 营业时间
     var hr = content.hours;
     function timeField(label, prop){
@@ -523,7 +525,6 @@
         return h('label', {class:'check'}, [cb, '临时休息（勾选后一直显示「休息中」，记得取消）']); })(),
       h('p', {class:'key', text:'改了时间后，记得到「全部文字」把 status_hours_note（营业时间说明）和 about_hours_value 也改一下。'})
     ]);
-    pane.appendChild(hours);
 
     // 无主包裹
     var parcels = h('details', {}, [h('summary', {text:'无主包裹（' + content.unclaimed.length + ' 个）'})]);
@@ -535,10 +536,9 @@
       ]));
     });
     parcels.appendChild(h('button', {class:'btn small', text:'＋ 新增包裹', onclick:function(){ content.unclaimed.push({code:'···', weight:'', date:''}); changed(); renderData(); reopen('无主包裹'); }}));
-    pane.appendChild(parcels);
 
     // 海运业务小框
-    pane.appendChild(listEditor('海运业务小框', 'seaTags', '首页「海运业务」下面那排小框。改中文会自动翻译英文、韩文。清空中文就不显示。'));
+    var seaTagsBox = listEditor('海运业务小框', 'seaTags', '首页「海运业务」下面那排小框。改中文会自动翻译英文、韩文。清空中文就不显示。');
 
     // 更多业务（第四项起）
     content.customServices = content.customServices || [];
@@ -587,10 +587,9 @@
       content.customServices.push({id:'svc' + Date.now().toString(36), title:{zh:'',en:'',kr:''}, desc:{zh:'',en:'',kr:''}, tags:[], rateOn:false});
       changed(); svcAgain();
     }}));
-    pane.appendChild(svcBox);
 
     // 合作伙伴
-    pane.appendChild(listEditor('合作伙伴', 'partners', '首页最下方的「合作伙伴」一栏，按顺序横向排开。清空全部名字，这一栏就自动隐藏。'));
+    var partnersBox = listEditor('合作伙伴', 'partners', '首页最下方的「合作伙伴」一栏，按顺序横向排开。清空全部名字，这一栏就自动隐藏。');
 
     // 联系方式
     var names ={wechat:'微信', line:'Line', ig:'Instagram', tg:'Telegram', xhs:'小红书'};
@@ -601,15 +600,44 @@
       var cb = h('input', {type:'checkbox', checked: !!c.show, onchange:function(){ c.show = cb.checked; changed(); }});
       contacts.appendChild(h('div', {class:'field'}, [h('label', {text:names[id]}), h('div', {class:'row', style:'flex-wrap:nowrap'}, [inp, h('label', {class:'check'}, [cb, '显示'])])]));
     });
+
+    // 价目表（前三项业务的）：挂到各自业务下面；更多业务的价目表仍在它自己的卡片里
+    var rateLabels = {sea:'海运业务价目表', cosmetics:'港台化妆品价目表', luggage:'行李寄存价目表'};
+    var customIds = (content.customServices || []).map(function(sv){ return sv.id; });
+    var rateBox = {};
+    Object.keys(content.rates).forEach(function(rk){
+      if(customIds.indexOf(rk) !== -1) return;
+      rateBox[rk] = rateEditor(rk, rateLabels[rk] || ('价目表 · ' + rk), null);
+    });
+    function takeRate(rk){ var b = rateBox[rk]; delete rateBox[rk]; return b; }
+
+    // ===== 按首页从上到下的顺序排列，每一项挂在它实际改动的板块下面 =====
+    function sec(title, hint){ return h('div', {class:'secname'}, [h('div', {text:title}), hint ? h('div', {class:'key', text:hint}) : null]); }
+    function box(title, hint, kids){ return h('details', {}, [h('summary', {text:title}), hint ? h('p', {class:'key', text:hint}) : null].concat(kids)); }
+
+    pane.appendChild(sec('首页顶部 · 大图', '主标题、副标题、按钮文字：到「文字样式」，点页面上的字来改。'));
+    pane.appendChild(promo);
+
+    pane.appendChild(sec('侧栏', '公告文字：到「文字样式」，点页面上的字来改。'));
+    pane.appendChild(hours);
+    pane.appendChild(parcels);
+
+    pane.appendChild(sec('经营业务', '每项业务的标题和介绍：到「文字样式」点页面上的字来改。这里管小框和价目表。'));
+    pane.appendChild(box('一 · 海运业务', '', [seaTagsBox, takeRate('sea')]));
+    pane.appendChild(box('二 · 港台化妆品大包裹', '', [takeRate('cosmetics')]));
+    pane.appendChild(box('三 · 行李寄存', '', [takeRate('luggage')]));
+    pane.appendChild(svcBox);
+    Object.keys(rateBox).forEach(function(rk){ pane.appendChild(rateBox[rk]); });   // 没有归属的价目表，保险起见留在这里
+
+    pane.appendChild(sec('联系我们', '板块标题和说明文字：到「文字样式」点页面上的字来改。'));
     pane.appendChild(contacts);
 
-    // 资费
-    var rateNames = {sea:'海运业务', cosmetics:'港台化妆品大包裹', luggage:'行李寄存'};
-    var customIds = (content.customServices || []).map(function(sv){ return sv.id; });
-    Object.keys(content.rates).forEach(function(rk){
-      if(customIds.indexOf(rk) !== -1) return;   // 更多业务的价目表在它自己的卡片里
-      pane.appendChild(rateEditor(rk, '资费 · ' + (rateNames[rk] || rk), null));
-    });
+    pane.appendChild(sec('关于我们', '介绍、地址、营业时间的文字：到「文字样式」点页面上的字来改；营业时间的开关在上面「侧栏」里。'));
+
+    pane.appendChild(sec('页面底部'));
+    pane.appendChild(partnersBox);
+
+    pane.appendChild(sec('其他'));
 
     // 全部文字
     var all = h('details', {}, [h('summary', {text:'全部文字（找不到点不到的字，在这里搜）'})]);
@@ -683,7 +711,11 @@
     return box;
   }
   function reopen(label){
-    document.querySelectorAll('#pane-data details').forEach(function(d){ if(d.querySelector('summary').textContent.indexOf(label) !== -1) d.open = true; });
+    // 打开匹配的折叠项，连同它外面的各层一起打开（现在有嵌套）
+    document.querySelectorAll('#pane-data details').forEach(function(d){
+      if(d.querySelector('summary').textContent.indexOf(label) === -1) return;
+      for(var e = d; e && e.id !== 'pane-data'; e = e.parentElement){ if(e.tagName === 'DETAILS') e.open = true; }
+    });
   }
 
   // ---------- 板块 ----------

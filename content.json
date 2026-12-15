@@ -14,27 +14,27 @@
     "services_cosmetics_title": {
       "zh": "直邮小包、Olive young/化妆品大包裹(韩>台湾)",
       "en": "Direct mail small packages, Olive Young/cosmetics large packages (Korea > Taiwan)",
-      "kr": "직배송 소포, 올리브영/화장품 대형 포장(한국 > 대만)"
+      "kr": "직배송 소포, 올리브영/화장품 대형 소포(한국 > 대만)"
     },
     "services_luggage_desc": {
       "zh": "行李长、短期寄存, 出差、旅行、回国时寄存均可。另有行李转寄中国大陆业务，详情请私信咨询。",
-      "en": "Short-term luggage storage in Seoul for business trips, travel, or layovers — message us for details.",
-      "kr": "출장, 여행, 경유 중 서울 시내 단기 짐 보관 서비스 — 자세한 사항은 메시지로 문의해 주세요."
+      "en": "Short- and long-term luggage storage — for business trips, travel, or when you head back home. We also forward luggage to mainland China; message us for details.",
+      "kr": "짐 단기·장기 보관 — 출장, 여행, 귀국 시 모두 맡기실 수 있습니다. 중국 본토로의 짐 재발송 서비스도 있으니 자세한 사항은 메시지로 문의해 주세요."
     },
     "hero_subline": {
       "zh": "海运大包裹 · 化妆品批发 · 行李寄存、转寄 —— 首尔、仁川两地仓储直发,一条私信,货就上路。",
-      "en": "Large shipping parcels · Cosmetics wholesale · Luggage storage and forwarding - direct shipping from warehousing in Seoul and Incheon, just send a private message and the goods will be on their way.",
-      "kr": "대형택배 · 화장품 도매 · 수하물 보관 및 배송 - 서울,인천 창고에서 직배송, 개인 메시지만 보내주시면 상품이 배송됩니다."
+      "en": "Large sea-freight parcels · Cosmetics wholesale · Luggage storage and forwarding — shipped direct from our Seoul and Incheon warehouses. Send one private message and your goods are on their way.",
+      "kr": "해상 대형 소포 · 화장품 도매 · 짐 보관·재발송 — 서울·인천 창고에서 바로 출고, 메시지 한 통이면 상품이 출발합니다."
     },
     "services_cosmetics_desc": {
       "zh": "每周平日每天！每天！每天！发货，入仓后三天！三天！三天！到台湾！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
-      "en": "Every weekday! Every day! Every day! Shipment, three days after warehousing! Three days! Three days! To Taiwan! Consolidated shipping and packing of beauty products, with support for large-volume, full-container shipments, ideal for distribution and wholesale purchases.",
-      "kr": "매주 평일 매일! 매일! 매일! 배송, 입고 후 3일! 3일! 3일! 대만으로! 뷰티 제품의 통합 배송 및 포장을 제공하며, 대량의 전체 박스 배송을 지원하여 유통 및 도매 구매에 적합합니다."
+      "en": "We ship every weekday! Every day! Every day! Arrives in Taiwan three days after warehousing! Three days! Three days! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
+      "kr": "평일 매일! 매일! 매일! 발송, 입고 후 3일! 3일! 3일! 만에 대만 도착! 뷰티 제품 합배송·포장, 대량 박스 단위 발송을 지원하여 유통 및 도매 구매에 적합합니다."
     },
     "about_body": {
       "zh": "能能贸易 四年物流+快递经验，专注小包直邮、海运大包裹、化妆品批发与行李寄存服务，以首尔、仁川两地仓储，把你在韩国看中的好物安全送到手中。",
-      "en": "NENG² Trading has four years of experience in logistics + express delivery. It specializes in small direct mail, large sea parcels, cosmetics wholesale and luggage storage services. With warehousing in Seoul and Incheon, it can safely deliver the good things you like in Korea to your hands.",
-      "kr": "능능무역은 물류 + 특급 배송 분야에서 4년의 경험을 보유하고 있습니다. 소형 다이렉트 메일, 대형 해상 소포, 화장품 도매 및 수하물 보관 서비스를 전문으로 합니다. 서울과 인천에 창고를 두고 있어 한국에서 좋아하는 좋은 물건을 안전하게 손끝까지 전달할 수 있습니다."
+      "en": "NENG² Trading brings four years of logistics and express-delivery experience. We specialize in direct-mail small parcels, large sea-freight parcels, cosmetics wholesale and luggage storage. With warehouses in Seoul and Incheon, we safely deliver what you love in Korea right into your hands.",
+      "kr": "능능무역은 물류·택배 분야에서 4년의 경험을 쌓았습니다. 소포 직배송, 해상 대형 소포, 화장품 도매, 짐 보관 서비스를 전문으로 하며, 서울과 인천 두 곳의 창고를 통해 한국에서 마음에 드신 좋은 물건을 안전하게 고객님 손에 전달해 드립니다."
     },
     "about_seoul_value": {
       "zh": "首尔特别市城东区圣水洞 峨嵯山路103 永东科技大厦 地下一层 2103号",
@@ -43,18 +43,18 @@
     },
     "about_incheon_value": {
       "zh": "仁川广域市元昌洞 北港路177番街 96号 C栋",
-      "en": "Building C, No. 96, 177th Street, Beigang-ro, Wonchang-dong, Incheon Metropolitan City",
+      "en": "Building C, 96 Bukhang-ro 177beon-gil, Wonchang-dong, Incheon Metropolitan City",
       "kr": "인천광역시 원창동 북항로 177번길 96호 C동"
     },
     "notice_body": {
       "zh": "欢迎关注能能贸易!首次下单可先私信咨询流程,我们会尽快回复。\n开业大酬宾 韩>台 ₩8000 起！\n·韩>日港小包裹业务即将上架！\n·目前韩>港大代理招募中，价格从优\n·另有服装空运线，只接大批量非品牌",
-      "en": "Welcome to follow NENG² Trading! When placing an order for the first time, you can send a private message to inquire about the process, and we will reply as soon as possible.\nBig opening offer Korea>Taiwan starting from ₩8000!\n·Korea>Japan-Hong Kong small parcel business will be launched soon!\n·Currently recruiting agents from South Korea>Hong Kong University, with favorable prices\n·There is also a clothing air freight line, which only accepts large quantities of non-brand products.",
-      "kr": "능능무역 팔로우를 환영합니다! 처음 주문하실 때 비밀댓글로 진행과정을 문의해주시면 최대한 빨리 답변해드리겠습니다.\n한국>대만 8000원부터 대대적인 오픈 제안!\n·한국>일본-홍콩 소포장 사업이 곧 시작됩니다!\n·현재 한국>홍콩대학교에서 에이전트를 모집하고 있으며 가격도 저렴합니다.\n·비 브랜드 제품만 대량으로 취급하는 의류 항공 화물 라인도 있습니다."
+      "en": "Welcome to follow NENG² Trading! When placing an order for the first time, you can send a private message to inquire about the process, and we will reply as soon as possible.\nGrand opening offer: Korea>Taiwan starting from ₩8000!\n·Korea>Japan/Hong Kong small parcel service coming soon!\n·Now recruiting major agents for Korea>Hong Kong, with preferential prices\n·There is also a clothing air freight line, which only accepts large quantities of non-branded goods",
+      "kr": "능능무역 팔로우를 환영합니다! 처음 주문하실 때 DM(개인 메시지)으로 진행 과정을 문의해 주시면 최대한 빨리 답변해 드리겠습니다.\n오픈 기념 특가! 한국>대만 8000원부터!\n·한국>일본·홍콩 소포 서비스가 곧 오픈합니다!\n·현재 한국>홍콩 총판(대리점)을 모집 중이며, 가격 우대해 드립니다\n·비브랜드 제품만 대량으로 취급하는 의류 항공 화물 라인도 있습니다"
     },
     "hero_eyebrow": {
       "zh": "首尔&仁川 · 跨境货运",
       "en": "Seoul & Incheon · Cross-border freight",
-      "kr": "서울&인천 · 국경간 화물"
+      "kr": "서울&인천 · 국제 화물"
     },
     "nav_tagline": {
       "zh": "SEOUL NENG² TRADING. CO",
@@ -63,7 +63,7 @@
     },
     "services_sea_title": {
       "zh": "海运、空运业务",
-      "en": "Shipping and air transport business",
+      "en": "Sea & Air Freight Business",
       "kr": "해운 및 항공운송업무"
     },
     "footer_note": {
@@ -73,8 +73,8 @@
     },
     "contact_subtitle": {
       "zh": "点击下方任一方式添加我们,备注「要发货」可优先回复。",
-      "en": "Click any of the methods below to add us, and remark \"to be shipped\" for priority reply.",
-      "kr": "아래 방법 중 하나를 클릭하여 당사를 추가하고, \"발송 예정\"이라고 기재하시면 우선 답변을 받으실 수 있습니다."
+      "en": "Click any of the methods below to add us, and note \"I want to ship\" for a priority reply.",
+      "kr": "아래 방법 중 하나를 클릭하여 추가해 주시고, “발송 문의”라고 남겨 주시면 우선 답변해 드립니다."
     }
   },
   "styles": {
@@ -126,7 +126,7 @@
     {
       "zh": "文件空运",
       "en": "Documents shipped by air",
-      "kr": "서류 항공으로"
+      "kr": "서류 항공 운송"
     }
   ],
   "customServices": [
@@ -134,13 +134,13 @@
       "id": "svcmwnknoo6",
       "title": {
         "zh": "软件定制开发",
-        "en": "Software custom development",
+        "en": "Custom Software Development",
         "kr": "소프트웨어 맞춤형 개발"
       },
       "desc": {
         "zh": "专门针对中小企业的贸易、仓储以及管理需求深度定制软件。（价格从优）",
-        "en": "The software is deeply customized specifically for the trade, warehousing and management needs of small and medium-sized enterprises. (price favorable)",
-        "kr": "이 소프트웨어는 중소기업의 무역, 창고 보관 및 관리 요구 사항에 맞게 특별히 맞춤화되었습니다. (가격이 유리함)"
+        "en": "Custom software built around the trade, warehousing and management needs of small and medium-sized businesses. (Preferential pricing)",
+        "kr": "중소기업의 무역·창고·관리 요구에 맞춰 소프트웨어를 맞춤 개발해 드립니다. (가격 우대)"
       },
       "tags": [],
       "rateOn": true
@@ -220,7 +220,7 @@
       "title": {
         "zh": "海运&空运业务 · 资费参考",
         "en": "Sea & Air Freight Business · Rate Reference",
-        "kr": "해상 및 항공 화물사업 · 관세안내"
+        "kr": "해상 및 항공 화물사업 · 요금 안내"
       },
       "note": {
         "zh": "具体资费根据重量、体积与品类核算,以实际报价为准。另有服装空运线，只接大批量非品牌",
@@ -231,13 +231,13 @@
         {
           "name": {
             "zh": "明星周边（泡重另算）",
-            "en": "Celebrity Merchandise (Bubble Wrap Weight Charged Separately)",
-            "kr": "연예인 굿즈(포장 무게 별도 계산)"
+            "en": "Celebrity Merchandise (Volumetric Weight Charged Separately)",
+            "kr": "연예인 굿즈(부피무게 별도 계산)"
           },
           "price": {
             "zh": "¥35/kg 5kg 起（不包国内）",
-            "en": "¥35/kg, minimum 5kg (excluding domestic shipping)",
-            "kr": "¥35/kg 5kg부터(국내 배송비 미포함)"
+            "en": "¥35/kg, minimum 5kg (excluding domestic shipping within China)",
+            "kr": "¥35/kg 5kg부터(중국 내 배송비 미포함)"
           }
         },
         {
@@ -280,7 +280,7 @@
           "name": {
             "zh": "文件空运",
             "en": "Documents shipped by air",
-            "kr": "항공으로 발송되는 서류"
+            "kr": "서류 항공 운송"
           },
           "price": {
             "zh": "₩30000/件 起",
@@ -291,25 +291,25 @@
         {
           "name": {
             "zh": "周边大包裹空运>台湾",
-            "en": "Regional Large Package Air Freight > Taiwan",
-            "kr": "주변 대형 소포 항공 운송 > 대만"
+            "en": "Merchandise Bulk Parcel Air Freight > Taiwan",
+            "kr": "굿즈 대형 소포 항공 운송 > 대만"
           },
           "price": {
-            "zh": "¥70起 5kg 起（清关费+运费自理）",
-            "en": "From ¥70 for 5kg and up (customs clearance fee + shipping fee to be borne by the customer)",
-            "kr": "70위안부터 5kg부터(통관료 + 운임 별도 부담)"
+            "zh": "¥70/kg 起，5kg 起送（清关费+运费自理）",
+            "en": "From ¥70/kg, minimum 5kg (customs clearance fee + shipping fee to be borne by the customer)",
+            "kr": "¥70/kg부터, 5kg부터 발송 가능(통관료 + 운임 별도 부담)"
           }
         },
         {
           "name": {
             "zh": "周边大包裹空运>香港",
-            "en": "Regional Large Package Air Freight > Hong Kong",
-            "kr": "주변 대형 소포 항공 운송 > 홍콩"
+            "en": "Merchandise Bulk Parcel Air Freight > Hong Kong",
+            "kr": "굿즈 대형 소포 항공 운송 > 홍콩"
           },
           "price": {
-            "zh": "¥70起 5kg 起（包运费，特殊地区不包）",
-            "en": "From ¥70 for 5kg (shipping included, except for special regions)",
-            "kr": "70위안부터 5kg부터(배송비 포함, 일부 지역 제외)"
+            "zh": "¥70/kg 起，5kg 起送（包运费，特殊地区不包）",
+            "en": "From ¥70/kg, minimum 5kg (shipping included, except for special regions)",
+            "kr": "¥70/kg부터, 5kg부터 발송 가능(운임 포함, 특수 지역 제외)"
           }
         }
       ]
@@ -318,19 +318,19 @@
       "title": {
         "zh": "韩台 一件代发&大包裹 资费参考",
         "en": "Korea and Taiwan Dropshipping & Large Package Rate Reference",
-        "kr": "한국 및 대만 Dropshipping 및 대형 패키지 요금 참조"
+        "kr": "한국·대만 드롭쉬핑 및 대형 소포 요금 안내"
       },
       "note": {
         "zh": "具体资费根据数量与品类核算,以实际报价为准",
-        "en": "The specific tariff is calculated based on quantity and category, and is subject to the actual quotation.",
-        "kr": "특정 관세는 수량과 카테고리에 따라 계산되며 실제 견적에 따릅니다."
+        "en": "Specific rates are calculated based on quantity and category; the actual quotation prevails.",
+        "kr": "구체적인 요금은 수량과 품목에 따라 산정되며, 실제 견적을 기준으로 합니다."
       },
       "rows": [
         {
           "name": {
             "zh": "大批量整箱 5kg以上",
-            "en": "Large batches of whole box more than 5kg",
-            "kr": "5kg이 넘는 전체 상자의 대량 배치"
+            "en": "Bulk full cartons, 5kg and above",
+            "kr": "대량 박스 단위 발송, 5kg 이상"
           },
           "price": {
             "zh": "₩8000/kg",
@@ -341,8 +341,8 @@
         {
           "name": {
             "zh": "直邮小包 3kg内",
-            "en": "Direct mail small package within 3kg",
-            "kr": "3kg 이내 다이렉트 메일 소형 패키지"
+            "en": "Direct-mail small parcels, within 3kg",
+            "kr": "3kg 이내 소포 직배송"
           },
           "price": {
             "zh": "₩8200/kg 起",
@@ -392,12 +392,12 @@
           "name": {
             "zh": "行李回国（一批5箱以内）",
             "en": "Shipping luggage back to China (up to 5 boxes per shipment)",
-            "kr": "짐 한국으로 배송(한 번에 5개 이하)"
+            "kr": "짐 중국으로 배송(한 번에 5개 이하)"
           },
           "price": {
             "zh": "₩9000/kg（包国内运费）",
-            "en": "₩9000/kg (domestic shipping included)",
-            "kr": "₩9000/kg (국내배송비 포함)"
+            "en": "₩9000/kg (shipping within China included)",
+            "kr": "₩9000/kg (중국 내 배송비 포함)"
           }
         },
         {

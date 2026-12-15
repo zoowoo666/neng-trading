@@ -412,7 +412,7 @@
     .modal-overlay,.modal-panel{transition:none;}
   }
   .modal-panel{
-    width:100%; max-width:26rem;
+    width:100%; max-width:30rem;
     max-height:82vh; overflow-y:auto;
     background:var(--paper);
     border:2px solid var(--ink);
@@ -432,18 +432,24 @@
     transition:background .12s ease, color .12s ease;
   }
   .modal-close:hover{background:var(--rust); color:var(--on-accent); border-color:var(--rust);}
-  .rate-table{width:100%; border-collapse:collapse; font-size:.9rem;}
-  .rate-table td{padding:.6rem 0; border-bottom:1px solid var(--line); vertical-align:top;}
-  .rate-table td:first-child{color:var(--ink); font-weight:600; padding-right:1rem;}
-  .rate-table td:last-child{text-align:right; font-weight:700; font-variant-numeric:tabular-nums; color:var(--rust); white-space:nowrap;}
+  /* 资费表：左名称、右价格，两列等比例可换行；括号/逗号后的补充说明另起一行变小字 */
+  .rate-table,.rate-table tbody{display:block; width:100%; font-size:.9rem;}
+  .rate-table tr{
+    display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    column-gap:1.25rem; align-items:baseline;
+    padding:.85rem 0; border-bottom:1px solid var(--line);
+  }
+  .rate-table tr:first-child{padding-top:.2rem;}
+  .rate-table td{display:block; padding:0; border:0; min-width:0; overflow-wrap:anywhere;}
+  .rate-table td:first-child{color:var(--ink); font-weight:600; line-height:1.45;}
+  .rate-table td:last-child{text-align:right; font-variant-numeric:tabular-nums;}
+  .rate-main{display:block; font-weight:700; color:var(--rust); line-height:1.4;}
+  .rate-sub{display:block; margin-top:.2rem; font-size:.76rem; font-weight:400; color:var(--umber); line-height:1.5;}
   .modal-footnote{font-size:.78rem; color:var(--umber); line-height:1.6; margin-top:1rem;}
   @media (max-width:560px){
-    /* 手机：资费表每行改成「名称在上、价格在下」，长价格不再把名称挤成竖条 */
-    .rate-table,.rate-table tbody{display:block;}
-    .rate-table tr{display:block; padding:.75rem 0; border-bottom:1px solid var(--line);}
-    .rate-table td{display:block; padding:0; border:0;}
-    .rate-table td:first-child{padding-right:0; margin-bottom:.2rem;}
-    .rate-table td:last-child{text-align:left; white-space:normal; line-height:1.5;}
+    /* 手机：名称在上、价格在下，左对齐 */
+    .rate-table tr{grid-template-columns:1fr; row-gap:.25rem;}
+    .rate-table td:last-child{text-align:left;}
     /* 手机：每项业务的「查看资费」都放在标题下面、靠左，四项位置一致 */
     .ledger-head{flex-direction:column; align-items:flex-start; gap:.6rem;}
   }
@@ -1338,7 +1344,16 @@
     (data.rows||[]).forEach(function(r){
       var tr = document.createElement('tr');
       tr.appendChild(el('td','', pick(r.name, currentLang)));
-      tr.appendChild(el('td','', pick(r.price, currentLang)));
+      var pt = document.createElement('td');
+      var raw = String(pick(r.price, currentLang) || '');
+      var m = raw.match(/^(.*?)(?:[,，、;；](?!\d)\s*|(?=[（(]))([\s\S]+)$/);
+      if(m && m[1].trim()){
+        pt.appendChild(el('span','rate-main', m[1].trim()));
+        pt.appendChild(el('span','rate-sub', m[2].trim()));
+      } else {
+        pt.appendChild(el('span','rate-main', raw));
+      }
+      tr.appendChild(pt);
       rateBodyEl.appendChild(tr);
     });
     rateNoteEl.textContent = pick(data.note, currentLang);

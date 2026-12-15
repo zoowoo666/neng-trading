@@ -295,9 +295,9 @@
             "kr": "굿즈 대형 소포 항공 운송 > 대만"
           },
           "price": {
-            "zh": "¥70/kg 起，5kg 起送（清关费+运费自理）",
-            "en": "From ¥70/kg, minimum 5kg (customs clearance fee + shipping fee to be borne by the customer)",
-            "kr": "¥70/kg부터, 5kg부터 발송 가능(통관료 + 운임 별도 부담)"
+            "zh": "¥70/kg 起,5kg起送(清关费+运费自理)",
+            "en": "Starting from ¥70/kg, shipping starts from 5kg (customs clearance fee + shipping fee is at your own expense)",
+            "kr": "70엔/kg부터, 배송은 5kg부터 시작됩니다. (통관비 + 배송비는 본인부담)"
           }
         },
         {
@@ -307,9 +307,9 @@
             "kr": "굿즈 대형 소포 항공 운송 > 홍콩"
           },
           "price": {
-            "zh": "¥70/kg 起，5kg 起送（包运费，特殊地区不包）",
-            "en": "From ¥70/kg, minimum 5kg (shipping included, except for special regions)",
-            "kr": "¥70/kg부터, 5kg부터 발송 가능(운임 포함, 특수 지역 제외)"
+            "zh": "¥70/kg 起,5kg起送(包运费,特殊地区不包)",
+            "en": "Starting from ¥70/kg, shipping starts from 5kg (freight included, not included in special areas)",
+            "kr": "70엔/kg부터, 배송은 5kg부터(배송료 포함, 특수 지역 제외)"
           }
         }
       ]

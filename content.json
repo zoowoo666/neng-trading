@@ -27,9 +27,9 @@
       "kr": "해상 대형 소포 · 화장품 도매 · 짐 보관·재발송 — 서울·인천 창고에서 바로 출고, 메시지 한 통이면 상품이 출발합니다."
     },
     "services_cosmetics_desc": {
-      "zh": "每周平日每天！每天！每天！发货，入仓后三天！三天！三天！到台湾！台湾境内运费+通关费用全包！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
-      "en": "Every day of the week! every day! every day! Shipping, three days after warehousing! Three days! Three days! To Taiwan! Shipping fee + customs clearance fee within Taiwan are all included! Consolidation and packaging of beauty products supports large-volume, full-box shipments and is suitable for distribution and wholesale purchasing.",
-      "kr": "매주 매일! 매일! 매일! 입고 후 3일만에 배송! 3일! 3일! 대만으로! 대만 내 배송비 + 통관 수수료가 모두 포함되어 있습니다! 뷰티 제품의 통합 및 포장은 대용량, 풀박스 배송을 지원하며 유통 및 도매 구매에 적합합니다."
+      "zh": "每周平日每天！每天！每天！发货，入仓后三天！三天！三天！到台湾！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
+      "en": "We ship every weekday! Every day! Every day! Arrives in Taiwan three days after warehousing! Three days! Three days! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
+      "kr": "평일 매일! 매일! 매일! 발송, 입고 후 3일! 3일! 3일! 만에 대만 도착! 뷰티 제품 합배송·포장, 대량 박스 단위 발송을 지원하여 유통 및 도매 구매에 적합합니다."
     },
     "about_body": {
       "zh": "能能贸易 四年物流+快递经验，专注小包直邮、海运大包裹、化妆品批发与行李寄存服务，以首尔、仁川两地仓储，把你在韩国看中的好物安全送到手中。",
@@ -37,9 +37,9 @@
       "kr": "능능무역은 물류·택배 분야에서 4년의 경험을 쌓았습니다. 소포 직배송, 해상 대형 소포, 화장품 도매, 짐 보관 서비스를 전문으로 하며, 서울과 인천 두 곳의 창고를 통해 한국에서 마음에 드신 좋은 물건을 안전하게 고객님 손에 전달해 드립니다."
     },
     "about_seoul_value": {
-      "zh": "首尔特别市城东区圣水洞 峨嵯山路103 永东科技大厦 地下一层 2103号",
-      "en": "No. 2103, B1, Yeongdong Technology Building, 103 Achasan-ro, Seongsu-dong, Seongdong-gu, Seoul",
-      "kr": "서울시 성동구 성수동 아차산로 103 영동테크노 지하 1층 2103호"
+      "zh": "首尔特别市城东区圣水洞 峨嵯山路103 永东科技大厦 地下一层 2103-3号",
+      "en": "No. 2103-3, B1, Yeongdong Technology Building, 103 Achasan-ro, Seongsu-dong, Seongdong-gu, Seoul",
+      "kr": "서울시 성동구 성수동 아차산로 103 영동기술빌딩 지하 1층 2103-3호"
     },
     "about_incheon_value": {
       "zh": "仁川广域市元昌洞 北港路177番街 96号 C栋",
@@ -295,9 +295,9 @@
             "kr": "굿즈 대형 소포 항공 운송 > 대만"
           },
           "price": {
-            "zh": "¥70/kg 起,5kg起送(清关费+运费自理)",
-            "en": "Starting from ¥70/kg, shipping starts from 5kg (customs clearance fee + shipping fee is at your own expense)",
-            "kr": "70엔/kg부터, 배송은 5kg부터 시작됩니다. (통관비 + 배송비는 본인부담)"
+            "zh": "¥70/kg 起，5kg 起送（清关费+运费自理）",
+            "en": "From ¥70/kg, minimum 5kg (customs clearance fee + shipping fee to be borne by the customer)",
+            "kr": "¥70/kg부터, 5kg부터 발송 가능(통관료 + 운임 별도 부담)"
           }
         },
         {
@@ -307,9 +307,9 @@
             "kr": "굿즈 대형 소포 항공 운송 > 홍콩"
           },
           "price": {
-            "zh": "¥70/kg 起,5kg起送(包运费,特殊地区不包)",
-            "en": "Starting from ¥70/kg, shipping starts from 5kg (freight included, not included in special areas)",
-            "kr": "70엔/kg부터, 배송은 5kg부터(배송료 포함, 특수 지역 제외)"
+            "zh": "¥70/kg 起，5kg 起送（包运费，特殊地区不包）",
+            "en": "From ¥70/kg, minimum 5kg (shipping included, except for special regions)",
+            "kr": "¥70/kg부터, 5kg부터 발송 가능(운임 포함, 특수 지역 제외)"
           }
         }
       ]
@@ -321,9 +321,9 @@
         "kr": "한국·대만 드롭쉬핑 및 대형 소포 요금 안내"
       },
       "note": {
-        "zh": "具体资费根据数量与品类核算,包裹体积重量为包裹长*宽*高/6000=体积重量，体积重量和实际重量之间取最大值计算运费。一切以实际报价为准",
-        "en": "The specific tariff is calculated based on the quantity and category. The volumetric weight of the package is the package length * width * height / 6000 = volumetric weight. The maximum value between the volumetric weight and the actual weight is used to calculate the freight. Everything is subject to actual quotation",
-        "kr": "특정 관세는 수량과 카테고리에 따라 계산됩니다. 패키지의 부피 중량은 패키지 길이 * 너비 * 높이 / 6000 = 부피 중량입니다. 부피 중량과 실제 중량 사이의 최대값을 사용하여 운임을 계산합니다. 모든 것은 실제 견적의 대상이 됩니다."
+        "zh": "具体资费根据数量与品类核算,以实际报价为准",
+        "en": "Specific rates are calculated based on quantity and category; the actual quotation prevails.",
+        "kr": "구체적인 요금은 수량과 품목에 따라 산정되며, 실제 견적을 기준으로 합니다."
       },
       "rows": [
         {

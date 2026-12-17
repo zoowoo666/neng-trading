@@ -1,0 +1,6 @@
+# 本地私人文件，永远不要上传
+.DS_Store
+*.rtf
+*token*
+*.pem
+.env

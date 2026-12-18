@@ -12,9 +12,9 @@
       "kr": "주문부터 배송까지 다음 5가지 카테고리로 배송 가능합니다."
     },
     "services_cosmetics_title": {
-      "zh": "直邮小包、Olive young/化妆品大包裹(韩>台湾)",
-      "en": "Direct mail small packages, Olive Young/cosmetics large packages (Korea > Taiwan)",
-      "kr": "직배송 소포, 올리브영/화장품 대형 소포(한국 > 대만)"
+      "zh": "直邮小包、包通关大包裹、Olive young/化妆品大包裹(韩>台湾)",
+      "en": "Direct mail small package, customs clearance large package, Olive young/cosmetics large package (Korea>Taiwan)",
+      "kr": "다이렉트 메일 소형화물, 통관 대형화물, 올리브영/화장품 대형화물 (한국>대만)"
     },
     "services_luggage_desc": {
       "zh": "行李长、短期寄存, 出差、旅行、回国时寄存均可。另有行李转寄中国大陆业务，详情请私信咨询。",
@@ -27,9 +27,9 @@
       "kr": "해상 대형 소포 · 화장품 도매 · 짐 보관·재발송 — 서울·인천 창고에서 바로 출고, 메시지 한 통이면 상품이 출발합니다."
     },
     "services_cosmetics_desc": {
-      "zh": "每周平日每天！每天！每天！发货，入仓后三天！三天！三天！到台湾！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
-      "en": "We ship every weekday! Every day! Every day! Arrives in Taiwan three days after warehousing! Three days! Three days! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
-      "kr": "평일 매일! 매일! 매일! 발송, 입고 후 3일! 3일! 3일! 만에 대만 도착! 뷰티 제품 합배송·포장, 대량 박스 단위 발송을 지원하여 유통 및 도매 구매에 적합합니다."
+      "zh": "每周平日每天！每天！每天！发货，入仓后正常情况两天内！到台北！三天内！到台南！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
+      "en": "Every day of the week! every day! every day! Delivery, normally within two days after warehousing! To Taipei! Within three days! Come to Tainan! Consolidation and packaging of beauty products supports large-volume, full-box shipments and is suitable for distribution and wholesale purchasing.",
+      "kr": "매주 매일! 매일! 매일! 배송은 보통 입고 후 2일 이내! 타이페이로! 3일 이내! 타이난으로 오세요! 뷰티 제품의 통합 및 포장은 대용량, 풀박스 배송을 지원하며 유통 및 도매 구매에 적합합니다."
     },
     "about_body": {
       "zh": "能能贸易 四年物流+快递经验，专注小包直邮、海运大包裹、化妆品批发与行李寄存服务，以首尔、仁川两地仓储，把你在韩国看中的好物安全送到手中。",
@@ -333,9 +333,9 @@
             "kr": "대량 박스 단위 발송, 5kg 이상"
           },
           "price": {
-            "zh": "₩8000/kg",
-            "en": "₩8000/kg",
-            "kr": "₩8000/kg"
+            "zh": "₩8400/kg",
+            "en": "₩8400/kg",
+            "kr": "₩8400/kg"
           }
         },
         {
@@ -345,9 +345,9 @@
             "kr": "3kg 이내 소포 직배송"
           },
           "price": {
-            "zh": "₩8200/kg 起",
-            "en": "Starting from ₩8200/kg",
-            "kr": "₩8200/kg부터 시작"
+            "zh": "₩8900/kg 起",
+            "en": "Starting from ₩8900/kg",
+            "kr": "₩8900/kg부터"
           }
         }
       ]

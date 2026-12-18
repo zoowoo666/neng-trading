@@ -13,8 +13,8 @@
     },
     "services_cosmetics_title": {
       "zh": "直邮小包、包通关大包裹、Olive young/化妆品大包裹(韩>台湾)",
-      "en": "Direct mail small package, customs clearance large package, Olive young/cosmetics large package (Korea>Taiwan)",
-      "kr": "다이렉트 메일 소형화물, 통관 대형화물, 올리브영/화장품 대형화물 (한국>대만)"
+      "en": "Direct-mail small parcels, customs-cleared large parcels, Olive Young / cosmetics large parcels (Korea > Taiwan)",
+      "kr": "직배송 소포, 통관 포함 대형 소포, 올리브영/화장품 대형 소포(한국 > 대만)"
     },
     "services_luggage_desc": {
       "zh": "行李长、短期寄存, 出差、旅行、回国时寄存均可。另有行李转寄中国大陆业务，详情请私信咨询。",
@@ -28,8 +28,8 @@
     },
     "services_cosmetics_desc": {
       "zh": "每周平日每天！每天！每天！发货，入仓后正常情况两天内！到台北！三天内！到台南！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
-      "en": "Every day of the week! every day! every day! Delivery, normally within two days after warehousing! To Taipei! Within three days! Come to Tainan! Consolidation and packaging of beauty products supports large-volume, full-box shipments and is suitable for distribution and wholesale purchasing.",
-      "kr": "매주 매일! 매일! 매일! 배송은 보통 입고 후 2일 이내! 타이페이로! 3일 이내! 타이난으로 오세요! 뷰티 제품의 통합 및 포장은 대용량, 풀박스 배송을 지원하며 유통 및 도매 구매에 적합합니다."
+      "en": "We ship every weekday! Every day! Every day! Normally arrives in Taipei within 2 days after warehousing! Within 3 days to Tainan! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
+      "kr": "평일 매일! 매일! 매일! 발송, 입고 후 보통 2일 이내 타이베이 도착! 3일 이내 타이난 도착! 뷰티 제품 합배송·포장, 대량 박스 단위 발송을 지원하여 유통 및 도매 구매에 적합합니다."
     },
     "about_body": {
       "zh": "能能贸易 四年物流+快递经验，专注小包直邮、海运大包裹、化妆品批发与行李寄存服务，以首尔、仁川两地仓储，把你在韩国看中的好物安全送到手中。",
@@ -296,8 +296,8 @@
           },
           "price": {
             "zh": "¥70/kg 起，5kg 起送（一单到底 清关+尾段运费全包！）",
-            "en": "Starting from ¥70/kg, shipping starts from 5kg (one order to the end, customs clearance + final freight included!)",
-            "kr": "70엔/kg부터 배송은 5kg부터 시작됩니다. (한 주문부터 끝까지, 통관 + 최종 운임 포함!)"
+            "en": "From ¥70/kg, minimum 5kg (one order all the way: customs clearance + last-leg shipping all included!)",
+            "kr": "¥70/kg부터, 5kg부터 발송 가능(한 번에 끝! 통관 + 마지막 구간 배송비 전부 포함!)"
           }
         },
         {

@@ -28,7 +28,7 @@
     },
     "services_cosmetics_desc": {
       "zh": "每周平日每天！每天！每天！发货，入仓后正常情况两天内！到台北！三天内！到台南！美妆产品集运打包,支持大批量整箱发货,适合分销与批发采购。",
-      "en": "We ship every weekday! Every day! Every day! Normally arrives in Taipei within 2 days after warehousing! Within 3 days to Tainan! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
+      "en": "We ship Mon～Fri! Normally arrives in Taipei within 2 days after warehousing! Within 3 days to Tainan! Consolidated shipping and packing of beauty products, with support for large-volume, full-carton shipments — ideal for distribution and wholesale purchases.",
       "kr": "평일 매일! 매일! 매일! 발송, 입고 후 보통 2일 이내 타이베이 도착! 3일 이내 타이난 도착! 뷰티 제품 합배송·포장, 대량 박스 단위 발송을 지원하여 유통 및 도매 구매에 적합합니다."
     },
     "about_body": {
@@ -44,11 +44,11 @@
     "about_incheon_value": {
       "zh": "仁川广域市元昌洞 北港路177番街 96号 C栋",
       "en": "Building C, 96 Bukhang-ro 177beon-gil, Wonchang-dong, Incheon Metropolitan City",
-      "kr": "인천광역시 원창동 북항로 177번길 96호 C동"
+      "kr": "인천광역시 원창동 북항로177번길 96 C동"
     },
     "notice_body": {
       "zh": "欢迎关注能能贸易!首次下单可先私信咨询流程,我们会尽快回复。\n开业大酬宾 韩>台 ₩8000 起！\n·韩>日港小包裹业务即将上架！\n·目前韩>港大代理招募中，价格从优\n·另有服装空运线，只接大批量非品牌",
-      "en": "Welcome to follow NENG² Trading! When placing an order for the first time, you can send a private message to inquire about the process, and we will reply as soon as possible.\nGrand opening offer: Korea>Taiwan starting from ₩8000!\n·Korea>Japan/Hong Kong small parcel service coming soon!\n·Now recruiting major agents for Korea>Hong Kong, with preferential prices\n·There is also a clothing air freight line, which only accepts large quantities of non-branded goods",
+      "en": "Thanks for following NENG² Trading! When placing an order for the first time, you can send a private message to inquire about the process, and we will reply as soon as possible.\nGrand opening offer: Korea>Taiwan starting from ₩8000!\n·Korea>Japan/Hong Kong small parcel service coming soon!\n·Now recruiting major agents for Korea>Hong Kong, with preferential prices\n·There is also a clothing air freight line, which only accepts large quantities of non-branded goods",
       "kr": "능능무역 팔로우를 환영합니다! 처음 주문하실 때 DM(개인 메시지)으로 진행 과정을 문의해 주시면 최대한 빨리 답변해 드리겠습니다.\n오픈 기념 특가! 한국>대만 8000원부터!\n·한국>일본·홍콩 소포 서비스가 곧 오픈합니다!\n·현재 한국>홍콩 총판(대리점)을 모집 중이며, 가격 우대해 드립니다\n·비브랜드 제품만 대량으로 취급하는 의류 항공 화물 라인도 있습니다"
     },
     "hero_eyebrow": {
@@ -317,8 +317,8 @@
     "cosmetics": {
       "title": {
         "zh": "韩台 一件代发&大包裹 资费参考",
-        "en": "Korea and Taiwan Dropshipping & Large Package Rate Reference",
-        "kr": "한국·대만 드롭쉬핑 및 대형 소포 요금 안내"
+        "en": "Korea → Taiwan Dropshipping & Large Package Rate Reference",
+        "kr": "한국→대만 드롭쉬핑 및 대형 소포 요금 안내"
       },
       "note": {
         "zh": "具体资费根据数量与品类核算,以实际报价为准",
@@ -429,8 +429,8 @@
     "svcmwnknoo6": {
       "title": {
         "zh": "软件定制资费参考",
-        "en": "Software customization fee reference",
-        "kr": "소프트웨어 맞춤화 수수료 참조"
+        "en": "Custom Software · Rate Reference",
+        "kr": "소프트웨어 맞춤 개발 · 요금 안내"
       },
       "note": {
         "zh": "具体价格请联系客服。",

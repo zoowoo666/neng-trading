@@ -366,26 +366,50 @@
       "rows": [
         {
           "name": {
-            "zh": "短期寄存(1–20天)",
-            "en": "Short-term storage (1–20 days)",
-            "kr": "단기 보관(1~20일)"
+            "zh": "不寄回国 · 单箱",
+            "en": "Staying in Korea · Single box",
+            "kr": "한국 내 보관(중국 미발송) · 1박스"
           },
           "price": {
-            "zh": "₩5000/箱/天",
-            "en": "₩5000/box/day",
-            "kr": "₩5000/박스/일"
+            "zh": "₩4,000/箱/天，15 天内；第 15 天起，满一个月封顶 ₩80,000",
+            "en": "₩4,000/box/day, for the first 15 days; from day 15 capped at ₩80,000 per month",
+            "kr": "₩4,000/박스/일, 15일 이내; 15일째부터 한 달 최대 ₩80,000"
           }
         },
         {
           "name": {
-            "zh": "长期寄存(30天以上)",
-            "en": "Long-term storage (more than 30 days)",
-            "kr": "장기보관(30일 이상)"
+            "zh": "不寄回国 · 三件包月",
+            "en": "Staying in Korea · 3-box monthly plan",
+            "kr": "한국 내 보관(중국 미발송) · 3박스 월 정액"
           },
           "price": {
-            "zh": "₩70000/3箱/月",
-            "en": "₩70000/3 boxes/month",
-            "kr": "₩70000/3박스/월"
+            "zh": "₩70,000/3 件，第一个月；第二个月起每月 ₩50,000",
+            "en": "₩70,000 for 3 boxes in the first month; from month 2, ₩50,000 per month",
+            "kr": "₩70,000/3박스, 첫 달; 둘째 달부터 매월 ₩50,000"
+          }
+        },
+        {
+          "name": {
+            "zh": "确定寄回国 · 单件",
+            "en": "Shipping back to China · Single box",
+            "kr": "중국 발송 확정 · 1박스"
+          },
+          "price": {
+            "zh": "₩3,000/箱/天，封顶 ₩70,000/月",
+            "en": "₩3,000/box/day, capped at ₩70,000 per month",
+            "kr": "₩3,000/박스/일, 한 달 최대 ₩70,000"
+          }
+        },
+        {
+          "name": {
+            "zh": "确定寄回国 · 三件包月",
+            "en": "Shipping back to China · 3-box monthly plan",
+            "kr": "중국 발송 확정 · 3박스 월 정액"
+          },
+          "price": {
+            "zh": "₩60,000/3 件，第一个月；第二个月起每月 ₩40,000",
+            "en": "₩60,000 for 3 boxes in the first month; from month 2, ₩40,000 per month",
+            "kr": "₩60,000/3박스, 첫 달; 둘째 달부터 매월 ₩40,000"
           }
         },
         {
